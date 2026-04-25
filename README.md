@@ -1,4 +1,5 @@
 # macOS-X1CG6
+<img width="392" height="653" alt="image" src="https://github.com/user-attachments/assets/ef33a7f5-cf3d-4a11-af62-31eed4476063" />
 
 Hackintosh EFI for Lenovo ThinkPad X1 Carbon Gen 6 (X1C6).
 
