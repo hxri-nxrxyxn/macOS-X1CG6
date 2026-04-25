@@ -1,0 +1,62 @@
+─ CPU
+  └── Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz
+      ├── Cores: 4
+      ├── Threads: 8
+      ├── SSE: SSE4.2
+      └── SSSE3: Supported
+
+─ Motherboard
+  ├── Model: 20KH004ATW
+  └── Manufacturer: LENOVO
+
+─ GPU
+  └── Intel(R) UHD Graphics 620
+      ├── Device ID: 0x5917
+      ├── Vendor: 0x8086
+      ├── PCI Path: PciRoot(0x0)/Pci(0x2,0x0)
+      └── ACPI Path: \_SB.PCI0.GFX0
+
+─ Memory
+  ├── K4EBE304EB-EGCG (Part-Number)
+  │   ├── Type: Unknown
+  │   ├── Slot
+  │   │   ├── Bank: BANK 0
+  │   │   └── Channel: ChannelA-DIMM0
+  │   ├── Frequency (MHz): 2133 MHz
+  │   ├── Manufacturer: Samsung
+  │   └── Capacity: 8192MB
+  └── K4EBE304EB-EGCG (Part-Number)
+      ├── Type: Unknown
+      ├── Slot
+      │   ├── Bank: BANK 2
+      │   └── Channel: ChannelB-DIMM0
+      ├── Frequency (MHz): 2133 MHz
+      ├── Manufacturer: Samsung
+      └── Capacity: 8192MB
+
+─ Network
+  ├── Wireless 8265 / 8275
+  │   ├── Device ID: 0x24FD
+  │   ├── Vendor: 0x8086
+  │   ├── PCI Path: PciRoot(0x0)/Pci(0x1c,0x0)/Pci(0x0,0x0)
+  │   └── ACPI Path: \_SB.PCI0.RP01.PXSX
+  └── Ethernet Connection (4) I219-V
+      ├── Device ID: 0x15D8
+      ├── Vendor: 0x8086
+      ├── PCI Path: PciRoot(0x0)/Pci(0x1f,0x6)
+      └── ACPI Path: \_SB.PCI0.GLAN
+
+─ Audio
+  ├── Realtek ALC285
+  │   ├── Device ID: 0x0285
+  │   └── Vendor: 0x10EC
+  └── Intel(R) Display Audio
+      ├── Device ID: 0x280B
+      └── Vendor: 0x8086
+
+─ Storage
+  └── WDC PC SN520 SDAPNUW-256G-1002
+      ├── Type: NVMe
+      ├── Connector: PCI Express
+      └── Location: Internal
+
